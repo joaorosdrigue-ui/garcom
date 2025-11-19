@@ -1,6 +1,24 @@
-# gitignore template for LangChain products, e.g., LangGraph, LangSmith
-# website: https://www.langchain.com/
-# website: https://www.langchain.com/langgraph
+# OSX
+#
+.DS_Store
 
-# LangGraph
-.langgraph_api/
+# node.js
+#
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# testing
+/coverage
+
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# build artifacts
+dist/
+webpack.log
